@@ -1,7 +1,17 @@
 import nodes.ExpressionNode;
 import parser.ExpressionParser;
 
+/**
+ * Main class for the TreeCalc application.
+ * This class demonstrates the usage of the expression parser and evaluator.
+ */
 public class Main {
+    /**
+     * Main method to run the TreeCalc application.
+     * It parses and evaluates a set of predefined expressions.
+     *
+     * @param args Command line arguments (not used in this application).
+     */
     public static void main(String[] args) {
         String[] testExpressions = {
                 "2 * 4 + 3",
